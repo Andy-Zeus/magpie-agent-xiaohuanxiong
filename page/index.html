@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小浣熊会话</title>
+<link rel="stylesheet" href="style.css">
+<script src="_magpie/bridge.js"></script>
+<script src="sessions.js"></script>
+<script src="live.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>小浣熊会话</h1>
+  <p id="meta">正在读取快照…</p>
+</header>
+<div class="layout">
+  <aside>
+    <input id="filter" type="search" placeholder="筛选标题或路径" autocomplete="off">
+    <ul id="list"></ul>
+  </aside>
+  <main id="thread">
+    <p class="empty">从左边选一个会话。</p>
+  </main>
+</div>
+</body>
+</html>
